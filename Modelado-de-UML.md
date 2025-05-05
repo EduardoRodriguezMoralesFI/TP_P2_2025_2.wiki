@@ -4,7 +4,7 @@
 
 # Diagrama de Clases
 ![Diagrama de flujo](https://github.com/user-attachments/assets/123aba3b-bfc4-4023-920c-07d4856f3e2c)
-#Diagrama de secuencia 
 
+#Diagrama de secuencia 
 
 ![DigramaUMLdeSecuencia](https://github.com/user-attachments/assets/24efbdcd-143c-43d6-9260-e1dee14630ed)
